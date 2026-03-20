@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pandas
+polars              
+scikit-learn        
+groq                
+python-dotenv       
